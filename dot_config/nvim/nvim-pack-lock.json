@@ -12,6 +12,10 @@
     "nvim-web-devicons": {
       "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
+    },
+    "zig.vim": {
+      "rev": "73c2ffe85081993017efcee4d22d623eb0a6bc32",
+      "src": "https://codeberg.org/ziglang/zig.vim"
     }
   }
 }
