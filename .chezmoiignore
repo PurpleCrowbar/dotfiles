@@ -1,6 +1,9 @@
 README.md
 
 {{- if eq .chezmoi.os "windows" }}
+.aliases
+.bashrc
+.bash_profile
 .config/ghostty
 .config/ghostty/**
 .zshrc
