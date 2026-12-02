@@ -27,3 +27,4 @@ vim.pack.add({
 })
 require("plugins.lualine")
 require("plugins.blink")
+require("neovide")
