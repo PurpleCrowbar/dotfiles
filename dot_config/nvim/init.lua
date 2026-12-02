@@ -23,7 +23,6 @@ for _, key in ipairs({ "k", "<Up>" }) do
 end
 
 vim.pack.add({
-    "https://github.com/nvim-lualine/lualine.nvim",
     "https://github.com/nvim-tree/nvim-web-devicons",
 })
 require("plugins.lualine")
