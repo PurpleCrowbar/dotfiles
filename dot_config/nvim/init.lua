@@ -11,7 +11,7 @@ o.confirm = true
 o.keymodel = "startsel,stopsel"
 o.cursorline = true
 o.cursorlineopt = "number"
-o.statuscolumn = " %s%=%{v:relnum?v:relnum:v:lnum} "
+o.statuscolumn = " %s%=%{v:virtnum == 0 ? (v:relnum > 0 ? v:relnum : v:lnum) : ''} "
 
 vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "yellow" } )
 
