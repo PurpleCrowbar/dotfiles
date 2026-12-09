@@ -8,6 +8,7 @@
 	prune = true
 [init]
 	defaultBranch = main
+	defaultObjectFormat = sha256
 [alias]
 	outgoing = log --oneline @{upstream}..HEAD
 	incoming = log --oneline HEAD..@{upstream}
