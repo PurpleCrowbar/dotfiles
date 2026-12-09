@@ -9,6 +9,8 @@
 [init]
 	defaultBranch = main
 	defaultObjectFormat = sha256
+[diff]
+	algorithm = histogram
 [alias]
 	outgoing = log --oneline @{upstream}..HEAD
 	incoming = log --oneline HEAD..@{upstream}
