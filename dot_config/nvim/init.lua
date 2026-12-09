@@ -12,15 +12,7 @@ o.keymodel = "startsel,stopsel"
 o.cursorline = true
 o.cursorlineopt = "number"
 o.statuscolumn = " %s%=%{v:virtnum == 0 ? (v:relnum > 0 ? v:relnum : v:lnum) : ''} "
-
 vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "yellow" } )
-
-for _, key in ipairs({ "j", "<Down>" }) do
-    vim.keymap.set({ "n", "x" }, key, "gj")
-end
-for _, key in ipairs({ "k", "<Up>" }) do
-    vim.keymap.set({ "n", "x" }, key, "gk")
-end
 
 vim.pack.add({
     "https://github.com/nvim-tree/nvim-web-devicons",
