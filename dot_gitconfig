@@ -13,4 +13,5 @@
 	algorithm = histogram
 [alias]
 	outgoing = log --oneline @{upstream}..HEAD
-	incoming = log --oneline HEAD..@{upstream}
+	incoming = "!git fetch && git log --oneline HEAD..@{upstream}"
+	hard-reset = reset --hard @{upstream}
