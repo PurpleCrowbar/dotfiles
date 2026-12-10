@@ -6,6 +6,11 @@ vim.pack.add({
 })
 
 require("blink.cmp").setup({
+    enabled = function()
+        return vim.bo.buftype ~= "prompt"
+            and vim.b.completion ~= false
+            and #vim.lsp.get_clients({ bufnr = 0 }) > 0
+    end,
     -- <C-space> open, <C-n>/<C-p> or <Up>/<Down> navigate,
     -- Tab to accept, <C-e> dismiss
     keymap = { preset = "super-tab" },
