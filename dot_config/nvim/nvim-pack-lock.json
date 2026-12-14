@@ -10,11 +10,11 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "zig.vim": {
-      "rev": "73c2ffe85081993017efcee4d22d623eb0a6bc32",
+      "rev": "1a7203c9986c56a6e872b74569780181f6e5e2e8",
       "src": "https://codeberg.org/ziglang/zig.vim"
     }
   }
