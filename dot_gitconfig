@@ -15,3 +15,5 @@
     outgoing = log --oneline @{upstream}..HEAD
     incoming = "!git fetch && git log --oneline HEAD..@{upstream}"
     hard-reset = reset --hard @{upstream}
+    prune-local = "!git fetch --all --prune && git for-each-ref --format='%(if:equals=[gone])%(upstream:track)%(then)%(refname:short)%(end)' refs/heads | while IFS= read -r branch; do [ -n \"$branch\" ] && git branch -D \"$branch\"; done"
+    all-statuses = branch --format='%(HEAD) %(refname:short) %(upstream:track)'
