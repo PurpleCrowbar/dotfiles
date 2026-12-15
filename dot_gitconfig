@@ -1,17 +1,17 @@
 [user]
-	email = 26198472+PurpleCrowbar@users.noreply.github.com
-	name = PurpleCrowbar
+    email = 26198472+PurpleCrowbar@users.noreply.github.com
+    name = PurpleCrowbar
 [core]
-	autocrlf = input
-	editor = nvim
+    autocrlf = input
+    editor = nvim
 [fetch]
-	prune = true
+    prune = true
 [init]
-	defaultBranch = main
-	defaultObjectFormat = sha256
+    defaultBranch = main
+    defaultObjectFormat = sha256
 [diff]
-	algorithm = histogram
+    algorithm = histogram
 [alias]
-	outgoing = log --oneline @{upstream}..HEAD
-	incoming = "!git fetch && git log --oneline HEAD..@{upstream}"
-	hard-reset = reset --hard @{upstream}
+    outgoing = log --oneline @{upstream}..HEAD
+    incoming = "!git fetch && git log --oneline HEAD..@{upstream}"
+    hard-reset = reset --hard @{upstream}
