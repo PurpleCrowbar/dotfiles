@@ -8,3 +8,7 @@ README.md
 .config/ghostty/**
 .zshrc
 {{- end }}
+
+{{ if ne .chezmoi.os "windows" }}
+Documents/PowerShell/**
+{{ end }}
